@@ -212,7 +212,7 @@ NETFORGE is an educational network simulation and analysis project. It models ne
 
 
 
-GitHub: https://github.com/wildflower-kai
+StreamLit : https://netforge.streamlit.app/
 
 
 
